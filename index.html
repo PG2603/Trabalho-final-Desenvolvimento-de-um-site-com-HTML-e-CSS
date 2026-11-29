@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal Respawn: guia de jogos eletrônicos com fichas, rankings, comparativos e glossário.">
+  <title>Início | Portal Respawn</title>
+  <link rel="icon" type="image/png" href="imagens/favicon.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- ===== Cabeçalho e menu de navegação horizontal (presente em todas as páginas) ===== -->
+  <div id="topo" class="cabecalho">
+    <a href="index.html"><img class="logo" src="imagens/logo.svg" alt="Logotipo do Portal Respawn: um controle de videogame"></a>
+    <span class="marca">Portal Respawn</span>
+    <div class="menu">
+      <ul>
+        <li><a href="index.html" class="ativo">Início</a></li>
+        <li><a href="jogos.html">Jogos</a></li>
+        <li><a href="rankings.html">Rankings</a></li>
+        <li><a href="comparativos.html">Comparativos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== Conteúdo principal ===== -->
+  <div id="conteudo">
+    <h1>Portal Respawn: seu guia de jogos eletrônicos</h1>
+
+    <img id="banner" src="imagens/banner.jpg" alt="Banner do Portal Respawn com um controle de videogame e blocos coloridos">
+
+    <p class="intro">
+      Bem-vindo ao <strong>Portal Respawn</strong>, um espaço para quem quer descobrir o próximo jogo sem perder tempo.
+      Aqui você encontra <em>fichas descritivas</em>, <u>rankings</u>, comparativos de plataformas e os requisitos
+      para saber se o seu computador aguenta. Em videogame, <em>respawn</em> é a volta ao jogo depois de uma derrota:
+      é exatamente assim que queremos que você se sinta, pronto para a próxima fase.
+    </p>
+
+    <!-- Navegação vertical: links para partes da mesma página -->
+    <div class="sumario">
+      <p>Nesta página</p>
+      <ul>
+        <li><a href="#destaques">Jogos em destaque</a></li>
+        <li><a href="#o-que-tem">O que há no portal</a></li>
+        <li><a href="#como-escolher">Como escolher um jogo</a></li>
+      </ul>
+    </div>
+
+    <div id="destaques">
+      <h2>Jogos em destaque</h2>
+      <p>Quatro histórias muito diferentes entre si. Clique na imagem para ir direto à ficha do jogo.</p>
+      <div class="cartao">
+        <h3>Hades</h3>
+        <!-- Imagem que funciona como link para a ficha em outra página (link combinado) -->
+        <a href="jogos.html#hades"><img class="img-cartao" src="imagens/hades.png" alt="Círculos vermelhos e chamas laranjas em volta de uma silhueta escura, ilustrando Hades"></a>
+        <p>Fugir do submundo grego: morrer faz parte da história. <span class="selo">Roguelike de ação</span></p>
+        <p><a href="jogos.html#hades">Ver a ficha completa de Hades</a></p>
+      </div>
+
+      <div class="cartao">
+        <h3>Hollow Knight</h3>
+        <!-- Imagem que funciona como link para a ficha em outra página (link combinado) -->
+        <a href="jogos.html#hollow-knight"><img class="img-cartao" src="imagens/hollow-knight.svg" alt="Máscara branca com chifres sobre fundo azul escuro, ilustrando Hollow Knight"></a>
+        <p>Um reino de insetos esquecido, desenhado à mão e cheio de segredos. <span class="selo">Metroidvania</span></p>
+        <p><a href="jogos.html#hollow-knight">Ver a ficha completa de Hollow Knight</a></p>
+      </div>
+
+      <div class="cartao">
+        <h3>Stardew Valley</h3>
+        <!-- Imagem que funciona como link para a ficha em outra página (link combinado) -->
+        <a href="jogos.html#stardew-valley"><img class="img-cartao" src="imagens/stardew-valley.gif" alt="Fazenda com plantações, uma casa de telhado vermelho e o sol brilhando, ilustrando Stardew Valley"></a>
+        <p>Herdar uma fazenda abandonada e fazer dela um lar. <span class="selo">Simulação de fazenda</span></p>
+        <p><a href="jogos.html#stardew-valley">Ver a ficha completa de Stardew Valley</a></p>
+      </div>
+
+      <div class="cartao">
+        <h3>The Witcher 3: Wild Hunt</h3>
+        <!-- Imagem que funciona como link para a ficha em outra página (link combinado) -->
+        <a href="jogos.html#witcher3"><img class="img-cartao" src="imagens/witcher3.jpg" alt="Floresta de pinheiros escuros sob uma lua cheia, com uma espada cravada ao centro, ilustrando The Witcher 3"></a>
+        <p>Um caçador de monstros, um mundo enorme e decisões que mudam o final. <span class="selo">RPG de mundo aberto</span></p>
+        <p><a href="jogos.html#witcher3">Ver a ficha completa de The Witcher 3: Wild Hunt</a></p>
+      </div>
+      <p class="destaque">
+        Quer saber se seu PC roda algum deles?
+        <a href="comparativos.html#requisitos">Veja a tabela de requisitos</a>.
+      </p>
+    </div>
+
+    <div id="o-que-tem">
+      <h2>O que há no portal</h2>
+      <ul class="lista-icone">
+        <li><a href="jogos.html">Fichas de 8 jogos</a> com resumo, público indicado e dados rápidos;</li>
+        <li><a href="jogos.html#catalogo">Catálogo por plataforma e gênero</a>, em listas aninhadas;</li>
+        <li><a href="rankings.html#ranking-invertido">Ranking em contagem regressiva</a>, do 8º ao 1º lugar;</li>
+        <li><a href="rankings.html#linha-do-tempo">Linha do tempo</a> dos lançamentos;</li>
+        <li><a href="comparativos.html#plataformas">Comparativo de plataformas</a> para cada jogo;</li>
+        <li><a href="sobre.html#glossario">Glossário</a> com termos como FPS, RPG, DLC e NPC.</li>
+      </ul>
+    </div>
+
+    <div id="como-escolher">
+      <h2>Como escolher seu próximo jogo</h2>
+      <ol>
+        <li>Defina em qual plataforma você joga: computador, console ou celular.</li>
+        <li>Confira os requisitos mínimos para não ter surpresas com o desempenho.</li>
+        <li>Escolha o gênero que combina com seu humor: ação, calma, estratégia ou competição.</li>
+        <li>Leia a ficha e veja o <strong>público indicado</strong>.</li>
+        <li>Compare a nota do portal com o <em>tempo</em> que você tem disponível.</li>
+      </ol>
+      <h3>Dica rápida</h3>
+      <p>
+        Se você está começando, <a href="jogos.html#stardew-valley">Stardew Valley</a> e
+        <a href="jogos.html#minecraft">Minecraft</a> funcionam bem até em celulares.<br>
+        Para jogar com amigos, olhe também <a href="jogos.html#rocket-league">Rocket League</a>.
+      </p>
+    </div>
+  </div>
+
+  <!-- ===== Rodapé com identificação do aluno ===== -->
+  <div id="rodape">
+    <hr>
+    <p class="voltar"><a href="#topo">Voltar ao topo</a></p>
+    <p>
+      &copy; 2026 Portal Respawn&reg; &mdash; projeto acadêmico de HTML &amp; CSS.<br>
+      IFPI &ndash; Disciplina IAW &ndash; Aluno(a): Pedro Gabriel Sales da Silva
+    </p>
+  </div>
+  <!-- Fim da página: Pedro Gabriel Sales da Silva | IFPI - IAW | Trabalho final -->
+</body>
+</html>

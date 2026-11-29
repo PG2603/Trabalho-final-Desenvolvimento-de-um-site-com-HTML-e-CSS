@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rankings dos jogos do portal: contagem regressiva, tabela de notas e linha do tempo.">
+  <title>Rankings | Portal Respawn</title>
+  <link rel="icon" type="image/png" href="imagens/favicon.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- ===== Cabeçalho e menu de navegação horizontal (presente em todas as páginas) ===== -->
+  <div id="topo" class="cabecalho">
+    <a href="index.html"><img class="logo" src="imagens/logo.svg" alt="Logotipo do Portal Respawn: um controle de videogame"></a>
+    <span class="marca">Portal Respawn</span>
+    <div class="menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="jogos.html">Jogos</a></li>
+        <li><a href="rankings.html" class="ativo">Rankings</a></li>
+        <li><a href="comparativos.html">Comparativos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== Conteúdo principal ===== -->
+  <div id="conteudo">
+    <h1>Rankings do Portal Respawn</h1>
+    <p class="intro">
+      As notas abaixo são <em>editoriais</em>: refletem a opinião do portal sobre história, jogabilidade, acessibilidade
+      e permanência do jogo ao longo dos anos. Não são médias de outros sites.
+    </p>
+
+    <!-- Navegação vertical: links para partes da mesma página -->
+    <div class="sumario">
+      <p>Nesta página</p>
+      <ul>
+        <li><a href="#ranking-invertido">Contagem regressiva</a></li>
+        <li><a href="#tabela-notas">Tabela de notas</a></li>
+        <li><a href="#linha-do-tempo">Linha do tempo</a></li>
+        <li><a href="#por-criterio">Por critério</a></li>
+      </ul>
+    </div>
+
+    <div id="ranking-invertido">
+      <h2>Contagem regressiva: do 8&ordm; ao 1&ordm; lugar</h2>
+      <p>Do menos para o mais bem avaliado. O jogo que fecha a lista é o campeão do portal.</p>
+      <!-- Lista ordenada invertida: atributo reversed -->
+      <ol class="lista-ranking" reversed>
+        <li><strong><a href="jogos.html#counter-strike-2">Counter-Strike 2</a></strong> &ndash; FPS tático, nota 8.6.</li>
+        <li><strong><a href="jogos.html#rocket-league">Rocket League</a></strong> &ndash; Esporte com carros, nota 8.8.</li>
+        <li><strong><a href="jogos.html#celeste">Celeste</a></strong> &ndash; Plataforma 2D, nota 9.0.</li>
+        <li><strong><a href="jogos.html#hollow-knight">Hollow Knight</a></strong> &ndash; Metroidvania, nota 9.1.</li>
+        <li><strong><a href="jogos.html#stardew-valley">Stardew Valley</a></strong> &ndash; Simulação de fazenda, nota 9.3.</li>
+        <li><strong><a href="jogos.html#hades">Hades</a></strong> &ndash; Roguelike de ação, nota 9.4.</li>
+        <li><strong><a href="jogos.html#minecraft">Minecraft</a></strong> &ndash; Sandbox, nota 9.5.</li>
+        <li><strong><a href="jogos.html#witcher3">The Witcher 3: Wild Hunt</a></strong> &ndash; RPG de mundo aberto, nota 9.7.</li>
+      </ol>
+    </div>
+
+    <div id="tabela-notas">
+      <h2>Tabela de notas</h2>
+      <table>
+        <caption>Classificação geral por nota do portal</caption>
+        <thead>
+          <tr>
+            <th>Posição</th>
+            <th>Jogo</th>
+            <th>Gênero</th>
+            <th>Ano</th>
+            <th>Nota</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="centro">1&ordm;</td>
+            <td>
+              <a href="jogos.html#witcher3"><img class="img-miniatura" src="imagens/witcher3.jpg" alt="Miniatura da ilustração de The Witcher 3: Wild Hunt"></a>
+              <a href="jogos.html#witcher3">The Witcher 3: Wild Hunt</a>
+            </td>
+            <td>RPG de mundo aberto</td>
+            <td class="centro">2015</td>
+            <td class="nota-alta centro">9.7</td>
+          </tr>
+          <tr>
+            <td class="centro">2&ordm;</td>
+            <td>
+              <a href="jogos.html#minecraft"><img class="img-miniatura" src="imagens/minecraft.jpg" alt="Miniatura da ilustração de Minecraft"></a>
+              <a href="jogos.html#minecraft">Minecraft</a>
+            </td>
+            <td>Sandbox</td>
+            <td class="centro">2011</td>
+            <td class="nota-alta centro">9.5</td>
+          </tr>
+          <tr>
+            <td class="centro">3&ordm;</td>
+            <td>
+              <a href="jogos.html#hades"><img class="img-miniatura" src="imagens/hades.png" alt="Miniatura da ilustração de Hades"></a>
+              <a href="jogos.html#hades">Hades</a>
+            </td>
+            <td>Roguelike de ação</td>
+            <td class="centro">2020</td>
+            <td class="nota-alta centro">9.4</td>
+          </tr>
+          <tr>
+            <td class="centro">4&ordm;</td>
+            <td>
+              <a href="jogos.html#stardew-valley"><img class="img-miniatura" src="imagens/stardew-valley.gif" alt="Miniatura da ilustração de Stardew Valley"></a>
+              <a href="jogos.html#stardew-valley">Stardew Valley</a>
+            </td>
+            <td>Simulação de fazenda</td>
+            <td class="centro">2016</td>
+            <td class="nota-alta centro">9.3</td>
+          </tr>
+          <tr>
+            <td class="centro">5&ordm;</td>
+            <td>
+              <a href="jogos.html#hollow-knight"><img class="img-miniatura" src="imagens/hollow-knight.svg" alt="Miniatura da ilustração de Hollow Knight"></a>
+              <a href="jogos.html#hollow-knight">Hollow Knight</a>
+            </td>
+            <td>Metroidvania</td>
+            <td class="centro">2017</td>
+            <td class="centro">9.1</td>
+          </tr>
+          <tr>
+            <td class="centro">6&ordm;</td>
+            <td>
+              <a href="jogos.html#celeste"><img class="img-miniatura" src="imagens/celeste.png" alt="Miniatura da ilustração de Celeste"></a>
+              <a href="jogos.html#celeste">Celeste</a>
+            </td>
+            <td>Plataforma 2D</td>
+            <td class="centro">2018</td>
+            <td class="centro">9.0</td>
+          </tr>
+          <tr>
+            <td class="centro">7&ordm;</td>
+            <td>
+              <a href="jogos.html#rocket-league"><img class="img-miniatura" src="imagens/rocket-league.png" alt="Miniatura da ilustração de Rocket League"></a>
+              <a href="jogos.html#rocket-league">Rocket League</a>
+            </td>
+            <td>Esporte com carros</td>
+            <td class="centro">2015</td>
+            <td class="centro">8.8</td>
+          </tr>
+          <tr>
+            <td class="centro">8&ordm;</td>
+            <td>
+              <a href="jogos.html#counter-strike-2"><img class="img-miniatura" src="imagens/counter-strike-2.jpg" alt="Miniatura da ilustração de Counter-Strike 2"></a>
+              <a href="jogos.html#counter-strike-2">Counter-Strike 2</a>
+            </td>
+            <td>FPS tático</td>
+            <td class="centro">2023</td>
+            <td class="centro">8.6</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">Notas de 0 a 10. Em amarelo, jogos com nota a partir de 9,3.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div id="linha-do-tempo">
+      <h2>Linha do tempo de lançamentos</h2>
+      <p>A numeração desta lista usa o atributo <strong>start</strong> no primeiro item e <strong>value</strong> nos demais, para mostrar o ano de lançamento.</p>
+      <!-- Numeração personalizada: start e value -->
+      <ol class="linha-tempo" start="2011">
+        <li><strong>Minecraft</strong> &ndash; Sandbox.</li>
+        <li value="2015"><strong>The Witcher 3: Wild Hunt</strong> &ndash; RPG de mundo aberto.</li>
+        <li value="2015"><strong>Rocket League</strong> &ndash; Esporte com carros.</li>
+        <li value="2016"><strong>Stardew Valley</strong> &ndash; Simulação de fazenda.</li>
+        <li value="2017"><strong>Hollow Knight</strong> &ndash; Metroidvania.</li>
+        <li value="2018"><strong>Celeste</strong> &ndash; Plataforma 2D.</li>
+        <li value="2020"><strong>Hades</strong> &ndash; Roguelike de ação.</li>
+        <li value="2023"><strong>Counter-Strike 2</strong> &ndash; FPS tático.</li>
+      </ol>
+    </div>
+
+    <div id="por-criterio">
+      <h2>Melhores jogos por critério</h2>
+      <img class="img-pequena" src="imagens/podio.png" alt="Pódio com três degraus numerados 2, 1 e 3 e uma coroa rosa ao centro">
+      <ul>
+        <li>Mais acessíveis para iniciantes
+          <ul>
+            <li><a href="jogos.html#stardew-valley">Stardew Valley</a></li>
+            <li><a href="jogos.html#minecraft">Minecraft</a></li>
+            <li><a href="jogos.html#celeste">Celeste</a> (com modo de assistência)</li>
+          </ul>
+        </li>
+        <li>Mais desafiadores
+          <ul>
+            <li><a href="jogos.html#hollow-knight">Hollow Knight</a></li>
+            <li><a href="jogos.html#counter-strike-2">Counter-Strike 2</a></li>
+            <li><a href="jogos.html#hades">Hades</a></li>
+          </ul>
+        </li>
+        <li>Melhores para jogar com amigos
+          <ul>
+            <li><a href="jogos.html#rocket-league">Rocket League</a></li>
+            <li><a href="jogos.html#minecraft">Minecraft</a></li>
+            <li><a href="jogos.html#counter-strike-2">Counter-Strike 2</a></li>
+          </ul>
+        </li>
+        <li>Melhores para histórias longas
+          <ul>
+            <li><a href="jogos.html#witcher3">The Witcher 3: Wild Hunt</a></li>
+            <li><a href="jogos.html#hades">Hades</a></li>
+          </ul>
+        </li>
+        <li>Melhores para partidas curtas
+          <ul>
+            <li><a href="jogos.html#rocket-league">Rocket League</a></li>
+            <li><a href="jogos.html#celeste">Celeste</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== Rodapé com identificação do aluno ===== -->
+  <div id="rodape">
+    <hr>
+    <p class="voltar"><a href="#topo">Voltar ao topo</a></p>
+    <p>
+      &copy; 2026 Portal Respawn&reg; &mdash; projeto acadêmico de HTML &amp; CSS.<br>
+      IFPI &ndash; Disciplina IAW &ndash; Aluno(a): Pedro Gabriel Sales da Silva
+    </p>
+  </div>
+  <!-- Fim da página: Pedro Gabriel Sales da Silva | IFPI - IAW | Trabalho final -->
+</body>
+</html>

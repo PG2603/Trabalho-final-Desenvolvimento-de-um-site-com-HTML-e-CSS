@@ -1,0 +1,484 @@
+/* ==========================================================
+   estilos.css - TEMA PRINCIPAL (noturno, estilo fliperama)
+   Portal Respawn - Trabalho final de IAW (IFPI)
+   Paleta: azul-noite #13233F, magenta #E5337F, amarelo #FFD23F, turquesa #2EC4B6, creme #F6F1E7
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* ---------- Estilos gerais (seletores de tags) ---------- */
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Nunito', Verdana, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #F6F1E7;
+  background-color: #13233F;
+  background-image: url("imagens/fundo.png");
+  background-repeat: repeat;
+  background-position: center top;
+  background-attachment: fixed;
+  margin: 0;
+}
+
+#conteudo {
+  width: 90%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1rem 0 2rem 0;
+}
+
+p {
+  margin: 0.8rem 0;
+}
+
+strong {
+  font-weight: 700;
+  color: #FFD23F;
+}
+
+em {
+  font-style: italic;
+  color: #7FE3D8;
+}
+
+u {
+  text-decoration: underline;
+}
+
+hr {
+  border: 0;
+  height: 4px;
+  background-image: linear-gradient(to right, #E5337F, #FFD23F, #2EC4B6);
+}
+
+/* ---------- Títulos (seletor agrupado + especializações) ---------- */
+h1, h2, h3 {
+  font-family: 'Bungee', Impact, 'Arial Black', sans-serif;
+  font-weight: normal;
+  letter-spacing: 1px;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #FFD23F;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  color: #2EC4B6;
+  border-bottom: 3px solid #E5337F;
+  padding-bottom: 6px;
+  margin-top: 2.2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: #FFD23F;
+  text-transform: none;
+}
+
+/* ---------- Cabeçalho e menu ---------- */
+.cabecalho {
+  background-image: linear-gradient(to right, #B3195E, #13233F);
+  border-bottom: 4px solid #FFD23F;
+  padding: 0.8rem 5%;
+}
+
+#topo {
+  font-family: 'Nunito', Verdana, Arial, sans-serif;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  vertical-align: middle;
+  border: 0;
+}
+
+.marca {
+  display: inline-block;
+  margin: 0 0 0 10px;
+  font-family: 'Bungee', Impact, 'Arial Black', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FFD23F;
+  vertical-align: middle;
+}
+
+.menu ul {
+  list-style-type: none;
+  margin: 0.8rem 0 0 0;
+  padding: 0;
+}
+
+.menu li {
+  display: inline-block;
+  margin: 4px 6px 4px 0;
+}
+
+.menu a:link,
+.menu a:visited {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #F6F1E7;
+  background-color: #13233F;
+  border: 2px solid #FFD23F;
+}
+
+.menu a:focus,
+.menu a:hover {
+  color: #13233F;
+  background-color: #FFD23F;
+  text-decoration: none;
+}
+
+.menu a:active {
+  background-color: #2EC4B6;
+}
+
+.menu a.ativo:link,
+.menu a.ativo:visited {
+  color: #13233F;
+  background-color: #FFD23F;
+}
+
+/* ---------- Links (pseudoclasses na ordem :link, :visited, :focus, :hover, :active) ---------- */
+a:link {
+  color: #5EE0D2;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #C9A7FF;
+}
+
+a:focus {
+  color: #FFD23F;
+  outline: 3px solid #FFD23F;
+}
+
+a:hover {
+  color: #13233F;
+  text-decoration: none;
+  background-color: #FFD23F;
+}
+
+a:active {
+  color: #FF7AB0;
+}
+
+/* ---------- Rodapé ---------- */
+#rodape {
+  color: #F6F1E7;
+  width: 90%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding-bottom: 2rem;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.voltar {
+  text-align: right;
+  font-weight: 700;
+}
+
+/* ---------- Classes de componentes ---------- */
+.intro {
+  text-align: justify;
+  font-size: 1.15rem;
+}
+
+.sumario {
+  border: 2px dashed #E5337F;
+  background-color: rgb(30, 52, 92);
+  padding: 0.6rem 1rem;
+  margin: 1.2rem 0;
+}
+
+.sumario p {
+  margin: 0 0 0.3rem 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.sumario ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sumario li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.cartao {
+  background-color: rgb(30, 52, 92);
+  border: 2px solid #2EC4B6;
+  padding: 1rem 1.2rem;
+  margin: 1.2rem 0;
+}
+
+.cartao h3 {
+  margin-top: 0.3rem;
+}
+
+.ficha {
+  background-color: rgb(30, 52, 92);
+  border: 2px solid #2EC4B6;
+  border-left: 10px solid #E5337F;
+  padding: 1rem 1.4rem;
+  margin: 1.6rem 0;
+}
+
+.ficha h2 {
+  margin-top: 0.4rem;
+}
+
+.destaque {
+  background-color: #FFD23F;
+  color: #13233F;
+  padding: 0.7rem 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.legenda {
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.selo {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #13233F;
+  background-color: #FFD23F;
+  padding: 2px 8px;
+}
+
+.nota-alta {
+  color: #FFD23F;
+  font-weight: 700;
+}
+
+/* ---------- Imagens (larguras em px e em %) ---------- */
+img {
+  border: 0;
+}
+
+.figura {
+  margin: 1rem 0;
+}
+
+#banner {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 4px solid #FFD23F;
+}
+
+.img-cartao {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.img-ficha {
+  width: 70%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 3px solid #2EC4B6;
+}
+
+.img-miniatura {
+  width: 96px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+  border: 2px solid #2EC4B6;
+}
+
+.img-pequena {
+  width: 40%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+}
+
+/* ---------- Listas ---------- */
+ul {
+  list-style-type: square;
+}
+
+ol {
+  list-style-type: decimal;
+}
+
+ul ul {
+  list-style-type: circle;
+}
+
+ul ul ul {
+  list-style-type: disc;
+}
+
+li {
+  margin: 0.25rem 0;
+}
+
+.lista-icone {
+  list-style-image: url("imagens/bullet.png");
+}
+
+.lista-ranking {
+  list-style-type: decimal-leading-zero;
+  font-size: 1.1rem;
+}
+
+.lista-ranking li {
+  margin: 0.6rem 0;
+}
+
+.linha-tempo {
+  list-style-type: upper-roman;
+}
+
+/* ---------- Abreviações e texto pré-formatado ---------- */
+abbr {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+pre {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: #7FE3D8;
+  background-color: #0B1426;
+  border: 2px solid #2EC4B6;
+  padding: 1rem;
+}
+
+/* ---------- Tabelas ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  background-color: rgb(30, 52, 92);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+caption {
+  font-family: 'Bungee', Impact, 'Arial Black', sans-serif;
+  font-size: 1.1rem;
+  color: #FFD23F;
+  text-align: left;
+  padding: 0 0 8px 0;
+}
+
+th, td {
+  border: 1px solid #2EC4B6;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #B3195E;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: rgb(30, 52, 92);
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgb(42, 72, 122);
+}
+
+tfoot td {
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+  background-color: rgb(30, 52, 92);
+}
+
+.centro {
+  text-align: center;
+}
+
+.direita {
+  text-align: right;
+}
+
+.tabela-separada {
+  border-collapse: separate;
+  border-spacing: 6px;
+}
+
+.tabela-separada th,
+.tabela-separada td {
+  border: 2px solid #2EC4B6;
+}
+
+.sim {
+  background-color: #1F7A5C;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}
+
+.nao {
+  background-color: #8A2348;
+  color: white;
+  text-align: center;
+}
+
+.leve {
+  background-color: #1F7A5C;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}
+
+.media {
+  background-color: #FFD23F;
+  color: #13233F;
+  font-weight: 700;
+  text-align: center;
+}
+
+.pesado {
+  background-color: #8A2348;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}

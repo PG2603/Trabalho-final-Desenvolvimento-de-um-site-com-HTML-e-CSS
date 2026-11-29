@@ -1,0 +1,484 @@
+/* ==========================================================
+   estilos-alternativos.css - TEMA ALTERNATIVO (claro, estilo papel)
+   Portal Respawn - Trabalho final de IAW (IFPI)
+   Paleta: creme #FFF8EC, vermelho #C1121F, azul #1B4965, laranja #F4A300, grafite #1F2937
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&family=Lato:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* ---------- Estilos gerais (seletores de tags) ---------- */
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Lato', Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #1F2937;
+  background-color: #FFF8EC;
+  background-image: url("imagens/fundo-claro.png");
+  background-repeat: repeat;
+  background-position: center top;
+  background-attachment: fixed;
+  margin: 0;
+}
+
+#conteudo {
+  width: 90%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1rem 0 2rem 0;
+}
+
+p {
+  margin: 0.8rem 0;
+}
+
+strong {
+  font-weight: 700;
+  color: #C1121F;
+}
+
+em {
+  font-style: italic;
+  color: #1B4965;
+}
+
+u {
+  text-decoration: underline;
+}
+
+hr {
+  border: 0;
+  height: 4px;
+  background-image: linear-gradient(to right, #1B4965, #F4A300, #C1121F);
+}
+
+/* ---------- Títulos (seletor agrupado + especializações) ---------- */
+h1, h2, h3 {
+  font-family: 'Pixelify Sans', 'Courier New', monospace;
+  font-weight: normal;
+  letter-spacing: 1px;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #C1121F;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  color: #1B4965;
+  border-bottom: 3px solid #F4A300;
+  padding-bottom: 6px;
+  margin-top: 2.2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: #9A3412;
+  text-transform: capitalize;
+}
+
+/* ---------- Cabeçalho e menu ---------- */
+.cabecalho {
+  background-image: linear-gradient(to right, #1B4965, #5FA8D3);
+  border-bottom: 4px solid #C1121F;
+  padding: 0.8rem 5%;
+}
+
+#topo {
+  font-family: 'Lato', Georgia, 'Times New Roman', serif;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  vertical-align: middle;
+  border: 0;
+}
+
+.marca {
+  display: inline-block;
+  margin: 0 0 0 10px;
+  font-family: 'Pixelify Sans', 'Courier New', monospace;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  text-transform: none;
+  color: #FFFFFF;
+  vertical-align: middle;
+}
+
+.menu ul {
+  list-style-type: none;
+  margin: 0.8rem 0 0 0;
+  padding: 0;
+}
+
+.menu li {
+  display: inline-block;
+  margin: 4px 6px 4px 0;
+}
+
+.menu a:link,
+.menu a:visited {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: none;
+  text-decoration: none;
+  color: #1B4965;
+  background-color: #FFF8EC;
+  border: 2px solid #1B4965;
+}
+
+.menu a:focus,
+.menu a:hover {
+  color: #FFFFFF;
+  background-color: #C1121F;
+  text-decoration: none;
+}
+
+.menu a:active {
+  background-color: #F4A300;
+}
+
+.menu a.ativo:link,
+.menu a.ativo:visited {
+  color: #FFFFFF;
+  background-color: #C1121F;
+}
+
+/* ---------- Links (pseudoclasses na ordem :link, :visited, :focus, :hover, :active) ---------- */
+a:link {
+  color: #0B5FA5;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #6A2C91;
+}
+
+a:focus {
+  color: #C1121F;
+  outline: 3px solid #C1121F;
+}
+
+a:hover {
+  color: #FFFFFF;
+  text-decoration: none;
+  background-color: #0B5FA5;
+}
+
+a:active {
+  color: #C1121F;
+}
+
+/* ---------- Rodapé ---------- */
+#rodape {
+  color: #1F2937;
+  width: 90%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding-bottom: 2rem;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.voltar {
+  text-align: right;
+  font-weight: 700;
+}
+
+/* ---------- Classes de componentes ---------- */
+.intro {
+  text-align: justify;
+  font-size: 1.15rem;
+}
+
+.sumario {
+  border: 2px dashed #F4A300;
+  background-color: #FFFFFF;
+  padding: 0.6rem 1rem;
+  margin: 1.2rem 0;
+}
+
+.sumario p {
+  margin: 0 0 0.3rem 0;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.sumario ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sumario li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.cartao {
+  background-color: #FFFFFF;
+  border: 2px solid #1B4965;
+  padding: 1rem 1.2rem;
+  margin: 1.2rem 0;
+}
+
+.cartao h3 {
+  margin-top: 0.3rem;
+}
+
+.ficha {
+  background-color: #FFFFFF;
+  border: 2px solid #1B4965;
+  border-left: 10px solid #F4A300;
+  padding: 1rem 1.4rem;
+  margin: 1.6rem 0;
+}
+
+.ficha h2 {
+  margin-top: 0.4rem;
+}
+
+.destaque {
+  background-color: #F4A300;
+  color: #1F2937;
+  padding: 0.7rem 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.legenda {
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.selo {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #1F2937;
+  background-color: #F4A300;
+  padding: 2px 8px;
+}
+
+.nota-alta {
+  color: #C1121F;
+  font-weight: 700;
+}
+
+/* ---------- Imagens (larguras em px e em %) ---------- */
+img {
+  border: 0;
+}
+
+.figura {
+  margin: 1rem 0;
+}
+
+#banner {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 4px solid #C1121F;
+}
+
+.img-cartao {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.img-ficha {
+  width: 70%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 3px solid #1B4965;
+}
+
+.img-miniatura {
+  width: 96px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+  border: 2px solid #1B4965;
+}
+
+.img-pequena {
+  width: 40%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+}
+
+/* ---------- Listas ---------- */
+ul {
+  list-style-type: circle;
+}
+
+ol {
+  list-style-type: decimal;
+}
+
+ul ul {
+  list-style-type: circle;
+}
+
+ul ul ul {
+  list-style-type: disc;
+}
+
+li {
+  margin: 0.25rem 0;
+}
+
+.lista-icone {
+  list-style-image: url("imagens/bullet-claro.png");
+}
+
+.lista-ranking {
+  list-style-type: decimal-leading-zero;
+  font-size: 1.1rem;
+}
+
+.lista-ranking li {
+  margin: 0.6rem 0;
+}
+
+.linha-tempo {
+  list-style-type: upper-roman;
+}
+
+/* ---------- Abreviações e texto pré-formatado ---------- */
+abbr {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+pre {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: #1B4965;
+  background-color: #EEF4F8;
+  border: 2px solid #1B4965;
+  padding: 1rem;
+}
+
+/* ---------- Tabelas ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  background-color: #FFFFFF;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+caption {
+  font-family: 'Pixelify Sans', 'Courier New', monospace;
+  font-size: 1.1rem;
+  color: #9A3412;
+  text-align: left;
+  padding: 0 0 8px 0;
+}
+
+th, td {
+  border: 1px solid #1B4965;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #1B4965;
+  color: white;
+  text-align: center;
+  text-transform: none;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #FDEBD3;
+}
+
+tfoot td {
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+  background-color: #FFFFFF;
+}
+
+.centro {
+  text-align: center;
+}
+
+.direita {
+  text-align: right;
+}
+
+.tabela-separada {
+  border-collapse: separate;
+  border-spacing: 6px;
+}
+
+.tabela-separada th,
+.tabela-separada td {
+  border: 2px solid #1B4965;
+}
+
+.sim {
+  background-color: #1E6B3A;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}
+
+.nao {
+  background-color: #9B1C1C;
+  color: white;
+  text-align: center;
+}
+
+.leve {
+  background-color: #1E6B3A;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}
+
+.media {
+  background-color: #F4A300;
+  color: #1F2937;
+  font-weight: 700;
+  text-align: center;
+}
+
+.pesado {
+  background-color: #9B1C1C;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}
