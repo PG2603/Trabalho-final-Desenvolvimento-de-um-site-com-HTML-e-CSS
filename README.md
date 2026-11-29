@@ -3,7 +3,7 @@
 Trabalho final de **IAW – IFPI** (Projeto 6: Portal de games), feito somente com HTML e CSS.
 
 **Aluno(a):** Pedro Gabriel Sales da Silva
-**Site publicado:** https://pg2603.github.io/trabalho-final-Desenvolvimento-de-um-site-com-HTML-e-CSS/
+**Site publicado:** https://pg2603.github.io/trabalho-final-Desenvolvimento-de-um-site-com-HTML-e-C/
 
 ## Descrição do site
 
