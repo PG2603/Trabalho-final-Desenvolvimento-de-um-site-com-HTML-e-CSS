@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <title>Controle de videogame em estilo plano</title>
+  <rect width="400" height="240" fill="#f6f1e7"/>
+  <rect x="40" y="60" width="320" height="130" rx="65" fill="#13233f"/>
+  <rect x="95" y="105" width="70" height="22" fill="#f6f1e7"/><rect x="119" y="81" width="22" height="70" fill="#f6f1e7"/>
+  <circle cx="260" cy="105" r="16" fill="#e5337f"/><circle cx="295" cy="135" r="16" fill="#2ec4b6"/><circle cx="225" cy="135" r="16" fill="#ffd23f"/>
+</svg>
